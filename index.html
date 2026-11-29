@@ -1,12 +1,6 @@
 <h1>丁皓轩的工具箱</h1>
-<input type="text" name="q" placeholder="请输入关键词">
-<button type="submit" onclick = "alert('hello')">搜索</button>
-<script>
-    function getInputValue() {
-        var inputVal = document.getElementById("myInput").value;
-        alert(inputVal);
-}
-</script>
+<input type="text" name="q" id = "s"placeholder="请输入关键词">
+<button type="submit" onclick = "alert(document.getElementById('s').value)">搜索</button>
 <h2>搜索引擎</h2>
 <a href="https://www.baidu.com">百度<br></a>
 <a href="https://www.bing.com">必应<br></a>
