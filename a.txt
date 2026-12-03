@@ -1,0 +1,4 @@
+<p id="p1" style="display:none">这是一个隐藏的段落。</p>
+<script>
+document.getElementById("p1").style.display = "block";
+</script>
