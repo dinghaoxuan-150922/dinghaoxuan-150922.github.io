@@ -1,6 +1,6 @@
 
 function myclick() {
-    a = document.getElementById("s").value;
+    let a = document.getElementById("s").value;
     document.getElementById("h1").style.display = "none";
     document.getElementById("h2").style.display = "none";
     document.getElementById("h3").style.display = "none";
