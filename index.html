@@ -4,17 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <title>丁皓轩的工具箱</title>
-    <script src="my_sc.js" defer></script>
+    <script src="my_sc.js"></script>
 </head>
 
 <body>
     <h1>丁皓轩的工具箱</h1>
-    <form id="search-form">
-        <label for="s">搜索网站：</label>
-        <input type="search" name="q" id="s" placeholder="请输入关键词">
-        <button type="submit">搜索</button>
-    </form>
-    <p id="search-status" role="status" aria-live="polite" hidden></p>
+    <input type="text" name="q" id="s" placeholder="请输入关键词">
+    <button type="submit" onclick="myclick()">搜索</button>
     <h2 id="h1">搜索引擎</h2>
     <a id="a1" href="https://www.baidu.com">百度<br></a>
     <a id="a2" href="https://www.bing.com">必应<br></a>
