@@ -114,7 +114,7 @@ function myclick() {
         document.getElementById("a92").style.display = "none";
         document.getElementById("a93").style.display = "none";
     }
-    if (a == "百度" || a == "baidu") {
+    else if (a == "百度" || a == "baidu") {
         document.getElementById("a1").style.display = "block";
         document.getElementById("a2").style.display = "none";
         document.getElementById("a3").style.display = "none";
@@ -209,7 +209,7 @@ function myclick() {
         document.getElementById("a92").style.display = "none";
         document.getElementById("a93").style.display = "none";
     }
-    if (a == "必应" || a == "bing"||a == "Microsoft Bing") {
+    else if (a == "必应" || a == "bing"||a == "Microsoft Bing") {
         document.getElementById("a1").style.display = "none";
         document.getElementById("a2").style.display = "block";
         document.getElementById("a3").style.display = "none";
@@ -304,7 +304,7 @@ function myclick() {
         document.getElementById("a92").style.display = "none";
         document.getElementById("a93").style.display = "none";
     }
-    if (a == "清空" || a == "clean") {
+    else if (a == "清空" || a == "clean") {
         document.getElementById("a1").style.display = "block";
         document.getElementById("a2").style.display = "block";
         document.getElementById("a3").style.display = "block";
